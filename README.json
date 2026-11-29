@@ -101,7 +101,7 @@
             "open_issues": 59,
             "owner": "mikeal",
             "repo": "watch",
-            "stars": 1285,
+            "stars": 1286,
             "topics": []
           },
           "first_seen": "2026-08-28T22:13:45.705Z"
@@ -232,10 +232,10 @@
             "language": "TypeScript",
             "license": "BlueOak-1.0.0",
             "last_commit": "2026-11-03T18:32:00Z",
-            "open_issues": 9,
+            "open_issues": 10,
             "owner": "isaacs",
             "repo": "rimraf",
-            "stars": 5861,
+            "stars": 5862,
             "topics": []
           },
           "first_seen": "2026-08-28T22:13:45.705Z"
@@ -791,7 +791,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T19:55:04.429Z",
+    "last_updated": "2026-11-29T20:24:16.489Z",
     "original_repository_info": {
       "archived": false,
       "description": "Everything awesome related to npm scripts and using npm as a build tool.",
