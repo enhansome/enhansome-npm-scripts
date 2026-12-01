@@ -15,8 +15,8 @@
             "id": 300367411,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T17:46:32Z",
-            "open_issues": 3,
+            "last_commit": "2026-12-01T01:24:12Z",
+            "open_issues": 4,
             "owner": "bcomnes",
             "repo": "npm-run-all2",
             "stars": 445,
@@ -791,7 +791,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T20:24:16.489Z",
+    "last_updated": "2026-12-01T01:48:49.442Z",
     "original_repository_info": {
       "archived": false,
       "description": "Everything awesome related to npm scripts and using npm as a build tool.",
