@@ -15,11 +15,11 @@
             "id": 300367411,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T01:24:12Z",
-            "open_issues": 4,
+            "last_commit": "2026-12-01T21:24:57Z",
+            "open_issues": 3,
             "owner": "bcomnes",
             "repo": "npm-run-all2",
-            "stars": 445,
+            "stars": 446,
             "topics": []
           },
           "first_seen": "2026-08-28T22:13:45.705Z"
@@ -146,10 +146,10 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-04-15T11:09:09Z",
-            "open_issues": 113,
+            "open_issues": 114,
             "owner": "http-party",
             "repo": "http-server",
-            "stars": 14245,
+            "stars": 14246,
             "topics": [
               "command-line",
               "hacktoberfest",
@@ -179,7 +179,7 @@
             "open_issues": 212,
             "owner": "tapio",
             "repo": "live-server",
-            "stars": 4570,
+            "stars": 4571,
             "topics": []
           },
           "first_seen": "2026-08-28T22:13:45.705Z"
@@ -235,7 +235,7 @@
             "open_issues": 10,
             "owner": "isaacs",
             "repo": "rimraf",
-            "stars": 5862,
+            "stars": 5863,
             "topics": []
           },
           "first_seen": "2026-08-28T22:13:45.705Z"
@@ -464,7 +464,7 @@
                 "open_issues": 22,
                 "owner": "shelljs",
                 "repo": "shx",
-                "stars": 1875,
+                "stars": 1876,
                 "topics": [
                   "bash",
                   "shelljs",
@@ -791,7 +791,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T01:48:49.442Z",
+    "last_updated": "2026-12-02T10:43:18.906Z",
     "original_repository_info": {
       "archived": false,
       "description": "Everything awesome related to npm scripts and using npm as a build tool.",
